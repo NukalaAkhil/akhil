@@ -8,6 +8,6 @@ def generate_password(length=10):
     return password
 
 if __name__ == "__main__":
-    print("🔐 Random Password Generator")
+    print(" Random Password Generator")
     n = int(input("Enter password length: "))
     print("Generated Password:", generate_password(n))
