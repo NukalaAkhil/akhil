@@ -11,4 +11,4 @@ if __name__ == "__main__":
     print(" Random Password Generator")
     n = int(input("Enter password length: "))
     print("Generated Password:", generate_password(n))
-i have edited
+i have edited it
